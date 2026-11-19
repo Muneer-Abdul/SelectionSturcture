@@ -28,7 +28,7 @@ Partial Class Form8
         Me.Button2 = New System.Windows.Forms.Button()
         Me.Button3 = New System.Windows.Forms.Button()
         Me.Label2 = New System.Windows.Forms.Label()
-        Me.Label3 = New System.Windows.Forms.Label()
+        Me.lblDisplay = New System.Windows.Forms.Label()
         Me.SuspendLayout()
         '
         'Label1
@@ -83,20 +83,20 @@ Partial Class Form8
         Me.Label2.TabIndex = 5
         Me.Label2.Text = "Multipication table:"
         '
-        'Label3
+        'lblDisplay
         '
-        Me.Label3.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.Label3.Location = New System.Drawing.Point(211, 212)
-        Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(168, 183)
-        Me.Label3.TabIndex = 6
+        Me.lblDisplay.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.lblDisplay.Location = New System.Drawing.Point(211, 212)
+        Me.lblDisplay.Name = "lblDisplay"
+        Me.lblDisplay.Size = New System.Drawing.Size(168, 183)
+        Me.lblDisplay.TabIndex = 6
         '
         'Form8
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(800, 450)
-        Me.Controls.Add(Me.Label3)
+        Me.Controls.Add(Me.lblDisplay)
         Me.Controls.Add(Me.Label2)
         Me.Controls.Add(Me.Button3)
         Me.Controls.Add(Me.Button2)
@@ -116,5 +116,5 @@ Partial Class Form8
     Friend WithEvents Button2 As Button
     Friend WithEvents Button3 As Button
     Friend WithEvents Label2 As Label
-    Friend WithEvents Label3 As Label
+    Friend WithEvents lblDisplay As Label
 End Class
