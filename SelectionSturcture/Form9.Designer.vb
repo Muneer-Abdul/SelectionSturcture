@@ -22,21 +22,22 @@ Partial Class Form9
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        Me.lblDispaly = New System.Windows.Forms.Label()
+        Me.lblDisplay = New System.Windows.Forms.Label()
         Me.Button1 = New System.Windows.Forms.Button()
         Me.Button2 = New System.Windows.Forms.Button()
         Me.Button3 = New System.Windows.Forms.Button()
         Me.Button4 = New System.Windows.Forms.Button()
         Me.Button5 = New System.Windows.Forms.Button()
+        Me.Button6 = New System.Windows.Forms.Button()
         Me.SuspendLayout()
         '
-        'lblDispaly
+        'lblDisplay
         '
-        Me.lblDispaly.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
-        Me.lblDispaly.Location = New System.Drawing.Point(73, 54)
-        Me.lblDispaly.Name = "lblDispaly"
-        Me.lblDispaly.Size = New System.Drawing.Size(367, 212)
-        Me.lblDispaly.TabIndex = 0
+        Me.lblDisplay.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle
+        Me.lblDisplay.Location = New System.Drawing.Point(73, 54)
+        Me.lblDisplay.Name = "lblDisplay"
+        Me.lblDisplay.Size = New System.Drawing.Size(367, 212)
+        Me.lblDisplay.TabIndex = 0
         '
         'Button1
         '
@@ -53,7 +54,7 @@ Partial Class Form9
         Me.Button2.Name = "Button2"
         Me.Button2.Size = New System.Drawing.Size(102, 42)
         Me.Button2.TabIndex = 2
-        Me.Button2.Text = "Button2"
+        Me.Button2.Text = "pretest Do Until Loop"
         Me.Button2.UseVisualStyleBackColor = True
         '
         'Button3
@@ -62,7 +63,7 @@ Partial Class Form9
         Me.Button3.Name = "Button3"
         Me.Button3.Size = New System.Drawing.Size(102, 42)
         Me.Button3.TabIndex = 3
-        Me.Button3.Text = "Button3"
+        Me.Button3.Text = "Posttest Do While Loop"
         Me.Button3.UseVisualStyleBackColor = True
         '
         'Button4
@@ -71,7 +72,7 @@ Partial Class Form9
         Me.Button4.Name = "Button4"
         Me.Button4.Size = New System.Drawing.Size(102, 42)
         Me.Button4.TabIndex = 4
-        Me.Button4.Text = "Button4"
+        Me.Button4.Text = "Posttest Do Until Loop"
         Me.Button4.UseVisualStyleBackColor = True
         '
         'Button5
@@ -80,30 +81,41 @@ Partial Class Form9
         Me.Button5.Name = "Button5"
         Me.Button5.Size = New System.Drawing.Size(102, 42)
         Me.Button5.TabIndex = 5
-        Me.Button5.Text = "Button5"
+        Me.Button5.Text = "For Next Loop"
         Me.Button5.UseVisualStyleBackColor = True
+        '
+        'Button6
+        '
+        Me.Button6.Location = New System.Drawing.Point(367, 345)
+        Me.Button6.Name = "Button6"
+        Me.Button6.Size = New System.Drawing.Size(110, 72)
+        Me.Button6.TabIndex = 6
+        Me.Button6.Text = "Exit"
+        Me.Button6.UseVisualStyleBackColor = True
         '
         'Form9
         '
         Me.AutoScaleDimensions = New System.Drawing.SizeF(8.0!, 16.0!)
         Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
         Me.ClientSize = New System.Drawing.Size(800, 450)
+        Me.Controls.Add(Me.Button6)
         Me.Controls.Add(Me.Button5)
         Me.Controls.Add(Me.Button4)
         Me.Controls.Add(Me.Button3)
         Me.Controls.Add(Me.Button2)
         Me.Controls.Add(Me.Button1)
-        Me.Controls.Add(Me.lblDispaly)
+        Me.Controls.Add(Me.lblDisplay)
         Me.Name = "Form9"
         Me.Text = "Form9"
         Me.ResumeLayout(False)
 
     End Sub
 
-    Friend WithEvents lblDispaly As Label
+    Friend WithEvents lblDisplay As Label
     Friend WithEvents Button1 As Button
     Friend WithEvents Button2 As Button
     Friend WithEvents Button3 As Button
     Friend WithEvents Button4 As Button
     Friend WithEvents Button5 As Button
+    Friend WithEvents Button6 As Button
 End Class

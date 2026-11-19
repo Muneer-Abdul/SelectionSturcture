@@ -30,4 +30,8 @@
     Private Sub Button7_Click(sender As Object, e As EventArgs) Handles Button7.Click
         Form8.Show()
     End Sub
+
+    Private Sub Button8_Click(sender As Object, e As EventArgs) Handles Button8.Click
+        Form9.Show()
+    End Sub
 End Class
